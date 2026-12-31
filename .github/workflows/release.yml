@@ -18,7 +18,7 @@ jobs:
       # Must match the version check-dist.yml builds with. The committed dist/ is
       # whatever that produced, and a different major here can rewrite the bundle for
       # reasons that have nothing to do with the source.
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: 24.x
 
