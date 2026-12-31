@@ -13,7 +13,7 @@ jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
 
       # Must match the version check-dist.yml builds with. The committed dist/ is
       # whatever that produced, and a different major here can rewrite the bundle for
